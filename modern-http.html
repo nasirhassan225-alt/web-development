@@ -8,11 +8,12 @@
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-<!-- Shared navigation keeps all Milestone #1 pages consistent. -->
+<a class="skip-link" href="#main-content">Skip to content</a>
+<!-- Shared navigation includes the self assessment on every project page. -->
 
 <header class="site-header">
   <div class="header-inner">
-    <div class="brand"><a href="index.html">HTTP: The Protocol That Carries the Web</a></div>
+    <div class="brand"><a href="index.html">HTTP: The Protocol That Carries the Web</a><span class="brand-label">A WEB DEVELOPMENT FIELD GUIDE</span></div>
     <nav aria-label="Main navigation">
       <ul>
         <li><a href="index.html">Home</a></li>
@@ -20,13 +21,14 @@
         <li><a href="how-http-works.html">How HTTP Works</a></li>
         <li><a href="modern-http.html" aria-current="page">Modern HTTP</a></li>
         <li><a href="concepts.html">Key Concepts</a></li>
+        <li><a href="quiz.html">Self Assessment</a></li>
         <li><a href="resources.html">Resources</a></li>
         <li><a href="about.html">About</a></li>
       </ul>
     </nav>
   </div>
 </header>
-<main>
+<main id="main-content">
 
 <section id="hero">
   <p class="eyebrow">Topic Page 3</p>
@@ -78,11 +80,12 @@
   <p>The long-term pattern is not simply “replace the old version.” HTTP/1.1, HTTP/2, and HTTP/3 continue to coexist because the public web values compatibility. Newer versions focus on secure transport, lower latency, better prioritization, and more reliable performance across changing network conditions.</p>
 </section>
 
+<section><h2>Inspect a Real Exchange</h2><ol><li>Open a page in Chrome, open Developer Tools, and select the Network panel.</li><li>Reload the page and select the main document request.</li><li>Inspect the request method, status code, request headers, and response headers. Look for <code>Content-Type</code> and <code>Cache-Control</code>.</li><li>Enable the Protocol column to compare negotiated protocols. You may see <code>h2</code> for HTTP/2 or <code>h3</code> for HTTP/3; support depends on the browser, network, and server.</li><li>Use Preserve log to keep requests across navigation. Disable cache while Developer Tools is open when you want to observe fresh network transfers.</li></ol><p>Follow the official <a href="https://developer.chrome.com/docs/devtools/network/reference">Chrome DevTools Network reference</a>. HTTPS protects data in transit, but does not guarantee that a website itself is trustworthy or free of application vulnerabilities.</p></section>
 </main>
 
 <footer class="site-footer">
   <div class="footer-inner">
-    <p><strong>IT 3203 Web Development — Project Milestone #1</strong></p>
+    <p><strong>IT 3203 Web Development — Project Milestone #2</strong></p>
     <p>This website is a class project for Kennesaw State University. Visit the <a href="https://ksuweb.github.io/IT3203/">IT 3203 class website</a>.</p>
     <p>Prepared by Nasir Hassan • Fall 2026</p>
   </div>

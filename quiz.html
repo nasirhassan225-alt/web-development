@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Test your understanding of HTTP with ten questions, a ten-minute timer, automatic grading, and explanations for every answer.">
+  <title>HTTP Self Assessment Quiz | IT 3203</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="quiz-data.js" defer></script>
+  <script src="quiz-core.js" defer></script>
+  <script src="quiz.js" defer></script>
+</head>
+<body class="quiz-page">
+<a class="skip-link" href="#main-content">Skip to content</a>
+<header class="site-header">
+  <div class="header-inner">
+    <div class="brand"><a href="index.html">HTTP: The Protocol That Carries the Web</a><span class="brand-label">A WEB DEVELOPMENT FIELD GUIDE</span></div>
+    <nav aria-label="Main navigation"><ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="history.html">HTTP Evolution</a></li>
+      <li><a href="how-http-works.html">How HTTP Works</a></li>
+      <li><a href="modern-http.html">Modern HTTP</a></li>
+      <li><a href="concepts.html">Key Concepts</a></li>
+      <li><a href="quiz.html" aria-current="page">Self Assessment</a></li>
+      <li><a href="resources.html">Resources</a></li>
+      <li><a href="about.html">About</a></li>
+    </ul></nav>
+  </div>
+</header>
+<main id="main-content">
+  <section class="quiz-intro" aria-labelledby="quiz-title">
+    <div><p class="eyebrow">Put your knowledge into practice</p><h1 id="quiz-title">How well do you<br>know HTTP?</h1><p class="lead">From the first request to modern QUIC connections. Check what you have learned, then use your results to guide your next read.</p></div>
+    <div class="quiz-facts" aria-label="Quiz rules">
+      <div><strong>10</strong><span>questions</span></div><div><strong>10 min</strong><span>time limit</span></div><div><strong>70%</strong><span>to pass</span></div>
+    </div>
+  </section>
+  <noscript><p class="notice">JavaScript is required for the timer and grading. Enable JavaScript and reload this page.</p></noscript>
+  <!-- The result summary is on this same page and is only shown after grading. -->
+  <section id="quiz-results" class="results-summary" aria-labelledby="results-heading" tabindex="-1" hidden>
+    <div><p class="eyebrow">Your results</p><h2 id="results-heading"><span id="result-outcome"></span> <span id="result-percent"></span></h2><p id="result-message"></p></div>
+    <dl class="result-stats"><div><dt>Total score</dt><dd id="result-score"></dd></div><div><dt>Time spent</dt><dd id="time-spent"></dd></div></dl>
+    <button type="button" class="button" data-reset-quiz>Retake quiz</button>
+  </section>
+  <div class="quiz-layout">
+    <aside class="quiz-sidebar" aria-label="Attempt controls">
+      <p id="quiz-state-label" class="eyebrow">Ready when you are</p>
+      <p class="timer-label">Time remaining</p><output id="time-remaining" class="timer" aria-label="Time remaining">10:00</output>
+      <label id="progress-label" for="answer-progress">0 of 10 answered</label>
+      <progress id="answer-progress" value="0" max="10">0 of 10 answered</progress>
+      <p class="quiz-rule">Each question is worth 1 point. Pass with at least 7 of 10. Unanswered questions receive 0 points.</p>
+      <p class="quiz-rule">The timer starts when you select Start quiz. At 00:00, your current answers are submitted automatically.</p>
+      <button type="button" id="start-quiz" class="button" disabled>Start quiz <span aria-hidden="true">→</span></button>
+      <button type="button" class="button button-secondary" data-reset-quiz>Reset quiz</button>
+      <p id="quiz-status" class="quiz-status" role="status" aria-live="polite">Read the rules, then select Start quiz.</p>
+      <a href="concepts.html" class="study-link">Review the key concepts <span aria-hidden="true">↗</span></a>
+    </aside>
+    <form id="quiz-form" autocomplete="off" aria-label="HTTP self assessment">
+      <fieldset id="quiz-controls" class="quiz-controls" disabled>
+        <legend class="sr-only">Ten HTTP questions</legend>
+        <div id="question-list"></div>
+      </fieldset>
+      <div class="submit-row"><div><strong>Ready to see your results?</strong><p>You can submit with unanswered questions. They receive 0 points.</p></div><button id="submit-quiz" class="button" type="submit" disabled>Submit answers <span aria-hidden="true">→</span></button></div>
+    </form>
+  </div>
+</main>
+<footer class="site-footer"><div class="footer-inner"><p><strong>IT 3203 Web Development — Project Milestone #2</strong></p><p>This website is a class project for Kennesaw State University. Visit the <a href="https://ksuweb.github.io/IT3203/">IT 3203 class website</a>.</p><p>Prepared by Nasir Hassan • Fall 2026</p></div></footer>
+</body>
+</html>

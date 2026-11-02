@@ -8,11 +8,12 @@
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-<!-- Shared navigation keeps all Milestone #1 pages consistent. -->
+<a class="skip-link" href="#main-content">Skip to content</a>
+<!-- Shared navigation includes the self assessment on every project page. -->
 
 <header class="site-header">
   <div class="header-inner">
-    <div class="brand"><a href="index.html">HTTP: The Protocol That Carries the Web</a></div>
+    <div class="brand"><a href="index.html">HTTP: The Protocol That Carries the Web</a><span class="brand-label">A WEB DEVELOPMENT FIELD GUIDE</span></div>
     <nav aria-label="Main navigation">
       <ul>
         <li><a href="index.html">Home</a></li>
@@ -20,13 +21,14 @@
         <li><a href="how-http-works.html">How HTTP Works</a></li>
         <li><a href="modern-http.html">Modern HTTP</a></li>
         <li><a href="concepts.html" aria-current="page">Key Concepts</a></li>
+        <li><a href="quiz.html">Self Assessment</a></li>
         <li><a href="resources.html">Resources</a></li>
         <li><a href="about.html">About</a></li>
       </ul>
     </nav>
   </div>
 </header>
-<main>
+<main id="main-content">
 
 <section id="hero">
   <p class="eyebrow">Key Concepts Page</p>
@@ -49,11 +51,13 @@
   <p>A browser can send a <strong>GET request</strong> over <strong>HTTPS</strong>. The request contains <strong>headers</strong>. The server returns an HTTP <strong>response</strong> with a <strong>status code</strong>. If the connection uses HTTP/3, the exchange is carried over <strong>QUIC</strong>. These terms describe different layers of the same interaction rather than unrelated technologies.</p>
 </section>
 
+<section id="caching"><h2>Caching and Conditional Requests</h2><p>The <code>Cache-Control</code> header provides directives for caching. For example, <code>max-age=300</code> permits a stored response to remain fresh for 300 seconds, subject to other cache rules. <code>no-cache</code> permits storage but requires successful validation before reuse; <code>no-store</code> tells a cache not to store the response.</p><p>An <code>ETag</code> is a validator that identifies a selected representation. A client can send <code>If-None-Match</code> to check whether its stored representation is still current. If it is, a server can return <code>304 Not Modified</code> instead of retransmitting the representation body. See <a href="https://www.rfc-editor.org/rfc/rfc9111.html">RFC 9111</a> for the caching rules.</p></section>
+<section><h2>Check Your Understanding</h2><p>The <a href="quiz.html">HTTP self assessment</a> covers methods, status codes, TLS, HTTP/2 multiplexing, HTTP/3, caching, and statelessness. Review these pages before starting the ten-minute attempt.</p></section>
 </main>
 
 <footer class="site-footer">
   <div class="footer-inner">
-    <p><strong>IT 3203 Web Development — Project Milestone #1</strong></p>
+    <p><strong>IT 3203 Web Development — Project Milestone #2</strong></p>
     <p>This website is a class project for Kennesaw State University. Visit the <a href="https://ksuweb.github.io/IT3203/">IT 3203 class website</a>.</p>
     <p>Prepared by Nasir Hassan • Fall 2026</p>
   </div>

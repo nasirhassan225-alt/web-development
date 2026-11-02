@@ -8,11 +8,12 @@
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-<!-- Shared navigation keeps all Milestone #1 pages consistent. -->
+<a class="skip-link" href="#main-content">Skip to content</a>
+<!-- Shared navigation includes the self assessment on every project page. -->
 
 <header class="site-header">
   <div class="header-inner">
-    <div class="brand"><a href="index.html">HTTP: The Protocol That Carries the Web</a></div>
+    <div class="brand"><a href="index.html">HTTP: The Protocol That Carries the Web</a><span class="brand-label">A WEB DEVELOPMENT FIELD GUIDE</span></div>
     <nav aria-label="Main navigation">
       <ul>
         <li><a href="index.html">Home</a></li>
@@ -20,13 +21,14 @@
         <li><a href="how-http-works.html">How HTTP Works</a></li>
         <li><a href="modern-http.html">Modern HTTP</a></li>
         <li><a href="concepts.html">Key Concepts</a></li>
+        <li><a href="quiz.html">Self Assessment</a></li>
         <li><a href="resources.html">Resources</a></li>
         <li><a href="about.html" aria-current="page">About</a></li>
       </ul>
     </nav>
   </div>
 </header>
-<main>
+<main id="main-content">
 
 <section id="hero">
   <p class="eyebrow">About Page</p>
@@ -51,9 +53,13 @@
 
 <section>
   <h2>Project Purpose</h2>
-  <p>This site was created for IT 3203 Project Milestone #1. It transforms my Assignment #1 research on HTTP into a multi-page website built with HTML and one shared CSS file. The project demonstrates semantic HTML structure, navigation, lists, tables, images, CSS selectors, CSS Grid/Flexbox, consistent styling, and organized technical content.</p>
+  <p>This site began with IT 3203 Project Milestone #1 and now includes the dynamic self assessment required for Milestone #2. It transforms my Assignment #1 research on HTTP into a multi-page website built with HTML and one shared CSS file. The project demonstrates semantic HTML structure, navigation, lists, tables, images, CSS selectors, CSS Grid/Flexbox, consistent styling, and organized technical content.</p>
 </section>
 
+<section>
+  <h2>Milestone 2 Functionality</h2>
+  <p>The self assessment uses native text inputs, radio buttons, and checkboxes. JavaScript starts a ten-minute timer, grades all ten questions, displays the final score and pass or fail outcome, and explains each correct answer. A retake clears the attempt and returns the timer to ten minutes. This practice quiz runs entirely in the browser and does not collect personal information.</p>
+</section>
 <section>
   <h2>What I Practiced</h2>
   <ul>
@@ -71,7 +77,7 @@
 
 <footer class="site-footer">
   <div class="footer-inner">
-    <p><strong>IT 3203 Web Development — Project Milestone #1</strong></p>
+    <p><strong>IT 3203 Web Development — Project Milestone #2</strong></p>
     <p>This website is a class project for Kennesaw State University. Visit the <a href="https://ksuweb.github.io/IT3203/">IT 3203 class website</a>.</p>
     <p>Prepared by Nasir Hassan • Fall 2026</p>
   </div>

@@ -8,11 +8,12 @@
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-<!-- Shared navigation keeps all Milestone #1 pages consistent. -->
+<a class="skip-link" href="#main-content">Skip to content</a>
+<!-- Shared navigation includes the self assessment on every project page. -->
 
 <header class="site-header">
   <div class="header-inner">
-    <div class="brand"><a href="index.html">HTTP: The Protocol That Carries the Web</a></div>
+    <div class="brand"><a href="index.html">HTTP: The Protocol That Carries the Web</a><span class="brand-label">A WEB DEVELOPMENT FIELD GUIDE</span></div>
     <nav aria-label="Main navigation">
       <ul>
         <li><a href="index.html">Home</a></li>
@@ -20,13 +21,14 @@
         <li><a href="how-http-works.html" aria-current="page">How HTTP Works</a></li>
         <li><a href="modern-http.html">Modern HTTP</a></li>
         <li><a href="concepts.html">Key Concepts</a></li>
+        <li><a href="quiz.html">Self Assessment</a></li>
         <li><a href="resources.html">Resources</a></li>
         <li><a href="about.html">About</a></li>
       </ul>
     </nav>
   </div>
 </header>
-<main>
+<main id="main-content">
 
 <section id="hero">
   <p class="eyebrow">Topic Page 2</p>
@@ -54,14 +56,14 @@
 <section>
   <h2>Request and Response Anatomy</h2>
   <div class="grid">
-    <article class="card"><h3>Start line</h3><p>A request begins with a method and target, such as <code>GET /products.html</code>. A response begins with a status such as <code>200 OK</code>.</p></article>
+    <article class="card"><h3>Start line</h3><p>In HTTP/1.1, a request begins with a method and target, such as <code>GET /products.html</code>. An HTTP/1.1 response begins with a status such as <code>200 OK</code>.</p></article>
     <article class="card"><h3>Headers</h3><p>Headers describe metadata such as content type, caching rules, authentication, cookies, accepted formats, and compression.</p></article>
     <article class="card"><h3>Body</h3><p>The body carries the payload when needed. It might contain HTML, JSON, form data, an uploaded file, or another media type.</p></article>
   </div>
 </section>
 
 <section>
-  <h2>Common HTTP Methods</h2>
+  <h2 id="http-methods">Common HTTP Methods</h2>
   <table>
     <thead><tr><th>Method</th><th>Typical Purpose</th><th>Simple Example</th></tr></thead>
     <tbody>
@@ -75,7 +77,7 @@
 </section>
 
 <section>
-  <h2>Status Code Families</h2>
+  <h2 id="status-codes">Status Code Families</h2>
   <ul>
     <li><strong>1xx — Informational:</strong> the exchange is continuing.</li>
     <li><strong>2xx — Success:</strong> the request worked, such as <code>200 OK</code>.</li>
@@ -85,8 +87,9 @@
   </ul>
 </section>
 
+<section id="safe-methods"><h2>Safe and Idempotent Methods</h2><p>A <strong>safe</strong> method does not ask the server to change resource state. GET, HEAD, OPTIONS, and TRACE are defined as safe by <a href="https://www.rfc-editor.org/rfc/rfc9110.html#section-9.2.1">RFC 9110 section 9.2.1</a>. HEAD requests the metadata that a GET response would provide, without the response body. OPTIONS asks about communication options.</p><p><strong>Idempotent</strong> means that repeating an identical request has the same intended effect as making it once. Safe methods are idempotent; PUT and DELETE are also idempotent, but are not safe. A server may still log a GET request. Safety describes what the client requests, rather than promising that the server performs no internal work.</p></section>
 <section class="callout">
-  <h2>HTTP Is Stateless</h2>
+  <h2 id="statelessness">HTTP Is Stateless</h2>
   <p>HTTP is designed so each request can be understood on its own. Websites create continuity across requests with tools such as cookies, session identifiers, tokens, browser storage, and server-side databases.</p>
 </section>
 
@@ -94,7 +97,7 @@
 
 <footer class="site-footer">
   <div class="footer-inner">
-    <p><strong>IT 3203 Web Development — Project Milestone #1</strong></p>
+    <p><strong>IT 3203 Web Development — Project Milestone #2</strong></p>
     <p>This website is a class project for Kennesaw State University. Visit the <a href="https://ksuweb.github.io/IT3203/">IT 3203 class website</a>.</p>
     <p>Prepared by Nasir Hassan • Fall 2026</p>
   </div>

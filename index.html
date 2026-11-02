@@ -8,10 +8,11 @@
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-<!-- Shared navigation keeps all Milestone #1 pages consistent. -->
+<a class="skip-link" href="#main-content">Skip to content</a>
+<!-- Shared navigation includes the self assessment on every project page. -->
 <header class="site-header">
   <div class="header-inner">
-    <div class="brand"><a href="index.html">HTTP: The Protocol That Carries the Web</a></div>
+    <div class="brand"><a href="index.html">HTTP: The Protocol That Carries the Web</a><span class="brand-label">A WEB DEVELOPMENT FIELD GUIDE</span></div>
     <nav aria-label="Main navigation">
       <ul>
         <li><a href="index.html" aria-current="page">Home</a></li>
@@ -19,15 +20,16 @@
         <li><a href="how-http-works.html">How HTTP Works</a></li>
         <li><a href="modern-http.html">Modern HTTP</a></li>
         <li><a href="concepts.html">Key Concepts</a></li>
+        <li><a href="quiz.html">Self Assessment</a></li>
         <li><a href="resources.html">Resources</a></li>
         <li><a href="about.html">About</a></li>
       </ul>
     </nav>
   </div>
 </header>
-<main>
+<main id="main-content">
 <section id="hero">
-  <p class="eyebrow">IT 3203 Web Development • Milestone #1</p>
+  <p class="eyebrow">IT 3203 Web Development • Milestone #2</p>
   <h1>HTTP: The Protocol That Carries the Web</h1>
   <p class="lead">The evolution, structure, and future of Hypertext Transfer Protocol.</p>
   <p>HTTP is the communication protocol that allows browsers, web servers, applications, APIs, and content delivery networks to exchange information across the World Wide Web. This project examines how HTTP grew from a one-line document request into the secure, high-performance protocol family used by modern web applications.</p>
@@ -57,6 +59,10 @@
   <figcaption>HTTP is a structured conversation between a client and a server.</figcaption>
 </figure>
 
+<section class="quiz-entry" aria-labelledby="quiz-entry-title">
+  <div><p class="eyebrow">New in Milestone 2</p><h2 id="quiz-entry-title">Test your HTTP knowledge</h2><p>Ten questions. Ten minutes. Feedback for every answer.</p></div>
+  <a class="button" href="quiz.html">Take the self assessment <span aria-hidden="true">→</span></a>
+</section>
 <section>
   <h2>Table of Contents</h2>
   <div class="grid">
@@ -76,7 +82,7 @@
 </main>
 <footer class="site-footer">
   <div class="footer-inner">
-    <p><strong>IT 3203 Web Development — Project Milestone #1</strong></p>
+    <p><strong>IT 3203 Web Development — Project Milestone #2</strong></p>
     <p>This website is a class project for Kennesaw State University. Visit the <a href="https://ksuweb.github.io/IT3203/">IT 3203 class website</a>.</p>
     <p>Prepared by Nasir Hassan • Fall 2026</p>
   </div>
